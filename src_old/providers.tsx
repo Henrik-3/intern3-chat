@@ -1,3 +1,4 @@
+// Hello world
 import { ThemeProvider } from "@/components/theme-provider"
 import { authClient } from "@/lib/auth-client"
 import { ConvexQueryClient } from "@convex-dev/react-query"
@@ -25,6 +26,7 @@ export const queryClient: QueryClient = new QueryClient({
 })
 convexQueryClient.connect(queryClient)
 
+
 export function Providers({ children }: { children: ReactNode }) {
     const router = useRouter()
 
@@ -50,7 +52,7 @@ export function Providers({ children }: { children: ReactNode }) {
                                 >
                                     {children}
 
-                                    <Toaster />
+                                    <Toaster />st
                                 </AuthUIProviderTanstack>
                             </ThemeProvider>
                         </AuthQueryProvider>
